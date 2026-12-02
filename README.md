@@ -6,7 +6,7 @@
 > 🇬🇧 [English version](https://cncg-bkk.github.io/kcd-bangkok-2027/en/)
 
 <p align="center">
-  <a href="https://sessionize.com/kcd-bangkok-2027/"><strong>👉 ส่ง Proposal บน Sessionize 👈</strong></a>
+  <a href="https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9"><strong>👉 ส่ง Proposal บน OCGroups 👈</strong></a>
 </p>
 
 ### 😎 ส่ง Talk แบบชาว Kubernetes
@@ -29,9 +29,9 @@ spec:
   language: [th, en]
   vendorNeutral: true                    # ให้ความรู้ ไม่ขายของ
   cfp:
-    opens: "2026-11-01"
+    opens: "2026-12-02"
     closes: "2027-01-22T23:59:00+07:00"  # ⏰ ไม่มีการขยายเวลา
-    submitTo: https://sessionize.com/kcd-bangkok-2027/
+    submitTo: https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9
 status:
   phase: Pending                         # → Accepted 🎉
 ```
@@ -57,7 +57,7 @@ KCD Bangkok 2027 เป็นงาน 1 วันสำหรับวิศว
 
 | กำหนดการ | วันที่ |
 | --- | --- |
-| เปิดรับ Proposal | อาทิตย์ 1 พฤศจิกายน 2569 |
+| เปิดรับ Proposal | พุธ 2 ธันวาคม 2569 |
 | ปิดรับ Proposal | ศุกร์ 22 มกราคม 2570 เวลา 23:59 น. (UTC+7) |
 | แจ้งผลการคัดเลือก | ภายในอังคาร 26 มกราคม 2570 |
 | วิทยากรยืนยันการเข้าร่วม | ภายในอาทิตย์ 31 มกราคม 2570 |
@@ -138,7 +138,7 @@ KCD Bangkok 2027 เป็นงาน 1 วันสำหรับวิศว
 
 ## 7. สิ่งที่ต้องส่ง
 
-ส่งผ่าน [Sessionize](https://sessionize.com/kcd-bangkok-2027/) โดยมีข้อมูลดังนี้
+ส่งผ่าน [OCGroups](https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9) โดยมีข้อมูลดังนี้
 
 1. **ชื่อ Session:** ชัดเจนและเจาะจง (ไม่เกินประมาณ 80 ตัวอักษร)
 2. **Abstract:** คำอธิบายที่จะแสดงบน Agenda (ไม่เกินประมาณ 1,000 ตัวอักษร)
@@ -218,7 +218,7 @@ Proposal จะได้รับการพิจารณาโดย **ค�
 มีคำถามเกี่ยวกับ Call for Speakers หรืองาน KCD Bangkok 2027 ติดต่อได้ที่
 
 - 💬 **Facebook:** [Cloud Native Bangkok](https://fb.me/cloud.native.bangkok)
-- 📝 **ส่ง Proposal:** [sessionize.com/kcd-bangkok-2027](https://sessionize.com/kcd-bangkok-2027/)
+- 📝 **ส่ง Proposal:** [ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9](https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9)
 - #️⃣ Hashtag: `#KCDBangkok`
 
 ---
