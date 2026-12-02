@@ -12,7 +12,7 @@ lang: en
 > 🇹🇭 [ภาษาไทย](https://cncg-bkk.github.io/kcd-bangkok-2027/)
 
 <p align="center">
-  <a href="https://sessionize.com/kcd-bangkok-2027/"><strong>👉 Submit your proposal on Sessionize 👈</strong></a>
+  <a href="https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9"><strong>👉 Submit your proposal on OCGroups 👈</strong></a>
 </p>
 
 ---
@@ -31,7 +31,7 @@ We welcome speakers of all experience levels, and **first-time speakers are stro
 
 | Milestone | Date |
 | --- | --- |
-| CFP opens | Sun, 1 November 2026 |
+| CFP opens | Wed, 2 December 2026 |
 | CFP closes | Fri, 22 January 2027, 23:59 ICT (UTC+7) |
 | Speaker notifications | By Tue, 26 January 2027 |
 | Speaker confirmation deadline | Sun, 31 January 2027 |
@@ -112,7 +112,7 @@ Please tag your proposal with one level:
 
 ## 7. What to Submit
 
-Your submission on [Sessionize](https://sessionize.com/kcd-bangkok-2027/) should include:
+Your submission on [OCGroups](https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9) should include:
 
 1. **Session title**: clear and specific (max ~80 characters)
 2. **Abstract**: what attendees will see on the agenda (max ~1,000 characters)
@@ -192,7 +192,7 @@ Please contact the organizers via [Facebook: Cloud Native Bangkok](https://fb.me
 Questions about the Call for Speakers or KCD Bangkok 2027? Reach us at:
 
 - 💬 **Facebook:** [Facebook: Cloud Native Bangkok](https://fb.me/cloud.native.bangkok)
-- 📝 **Submit:** [sessionize.com/kcd-bangkok-2027](https://sessionize.com/kcd-bangkok-2027/)
+- 📝 **Submit:** [ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9](https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9)
 - #️⃣ Hashtag: `#KCDBangkok`
 
 ---
